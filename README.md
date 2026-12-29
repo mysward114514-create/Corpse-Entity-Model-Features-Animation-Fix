@@ -1,4 +1,4 @@
-# Corpse × Entity Model Features (EMF) | 修复遗体跟随玩家动作 · Fix Corpses Mirroring Player Animations
+# 修复重生后遗体跟着玩家走路的问题｜Corpse 与 Entity Model Features（EMF）兼容补丁
 
 修复同时使用 Corpse 和 Entity Model Features（EMF）时，重生后遗体跟着玩家走路、潜行和跳跃的问题。保留玩家动作和遗物取回功能。
 
